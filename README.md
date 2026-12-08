@@ -192,6 +192,7 @@ Developer resources from networks and payment providers for purchases that an ag
 - [PayPal Agentic Commerce Services](https://developer.paypal.com/agentic-commerce-services/about) - PayPal's developer services for agentic commerce. [Analysis](https://www.agentic-commerce.sh/en/news/paypal-agentic-virtual-card/)
 - [Lightspark Agent Accounts](https://www.lightspark.com/news/lightspark/introducing-lightspark-agent-accounts) - Payment accounts that an AI agent can hold and spend from. [Analysis](https://www.agentic-commerce.sh/en/news/lightspark-agent-accounts/)
 - [AWS Marketplace agentic payments](https://aws.amazon.com/about-aws/whats-new/2026/11/marketplace-agentic-payments-agentcore/) - Pay-per-request purchases by agents with x402 and AgentCore. [Analysis](https://www.agentic-commerce.sh/en/news/aws-marketplace-agentcore-x402/)
+- [IMBA Wallet Agent API & MCP](https://api-docs.imbawallet.com) - Ed25519-signed REST API (OpenAPI 3.0.3) and MIT MCP servers (`https://github.com/IMBAwallet/agent-mcp`) enabling AI agents to issue prepaid USDT-funded virtual Visa/Mastercard cards, buy travel eSIMs (150+ countries), and purchase ~20,000 gift cards.
 
 ## Agent identity and verification
 
